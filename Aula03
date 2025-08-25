@@ -1,0 +1,36 @@
+# #Ativiade 01
+# num = int(input("Digite um número inteiro"))
+# print(num)
+
+# if num >= 0:
+#     print("Número positivo ou zero")
+# else:
+#     print("Número negativo")
+    
+#Atividade 02 Login simples
+
+# senha = int(input('Dgite uma senha'))
+# print(senha)
+
+# if senha == "1234"
+# print("Acesso permitido")
+
+# else:
+# pint("Acesso negado")
+
+# #Atividade 03
+# num = int(input("Digite um número"))
+
+# if num % 2 == 0:
+#     print ("O número é par")
+# else: 
+#     print("O número é impar")
+
+#Atividade 04
+nota = int(input("Digite sua nota"))
+print(nota)
+
+if nota >= 6:
+    print("Aprovado!")
+else:
+    print("Reprovado!")
